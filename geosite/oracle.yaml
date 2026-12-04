@@ -4,6 +4,8 @@
 # 说明：官方 meta-rules-dat 未发布 oracle 类目（v2fly 源表有 oracle 条目，但没编译出 .mrs）。
 #       这里只补 Oracle Cloud 控制台与登录链路要用的两个根域；
 #       v2fly 源表其余条目（java、sun.com、virtualbox.org 等）与云控制台分流无关，不收。
+#       另收 komari.styrigx.com 一条：自建 Komari 面板（甲骨文东京 #2），走甲骨文组就近到达。
 payload:
   - "+.oracle.com"        # Oracle 主站、账户、文档
   - "+.oraclecloud.com"   # OCI 控制台、登录认证（IDCS）、各区域 API 入口
+  - "komari.styrigx.com"   # 自建 Komari 面板（甲骨文东京 #2）
