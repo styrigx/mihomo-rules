@@ -1,0 +1,451 @@
+{
+  "generated_at": "2026-12-11T19:43:48Z",
+  "source": {
+    "repo": "styrigx/mihomo-rules",
+    "commit": "83ad17b4d323bfea236ae5263db95fd57d87a628"
+  },
+  "upstream": {
+    "metacubex": {
+      "repo": "MetaCubeX/meta-rules-dat",
+      "branch": "meta",
+      "commit": "8600f4938937951c63ab77764e067cc0254ba858"
+    }
+  },
+  "mihomo": "Mihomo Meta v1.19.33 linux amd64 with go1.26.10 Wed Oct 21 16:39:55 UTC 2026",
+  "forced": false,
+  "content_hash": "a3a325c33a95ab946e7bccb1fdda42b0ac9aeaafac5732d25c9a7c02e9581123",
+  "sets": {
+    "geosite/overseas": {
+      "count": 26590,
+      "upstream_count": 27261,
+      "own_count": 0,
+      "own_already_upstream": 0,
+      "dropped_covered": 671,
+      "excluded": 0,
+      "skipped": {},
+      "sources": [
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/geolocation-!cn.yaml",
+          "format": "payload",
+          "count": 27261
+        }
+      ],
+      "own": null,
+      "state": "fresh",
+      "provider": "Overseas_mrs",
+      "behavior": "domain",
+      "sha256": {
+        "overseas.yaml": "e56a8af82cfc8605e5af82d62a79bccca0a9700e2aed6cea9e2dd349d9b6f61c",
+        "overseas.mrs": "c45596c306bacb09d13601c8cbf306d21d32252f56377b6e94aa3361b9fe4cf7"
+      }
+    },
+    "geosite/cn": {
+      "count": 110177,
+      "upstream_count": 110177,
+      "own_count": 0,
+      "own_already_upstream": 0,
+      "dropped_covered": 0,
+      "excluded": 0,
+      "skipped": {},
+      "sources": [
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/cn.yaml",
+          "format": "payload",
+          "count": 110177
+        }
+      ],
+      "own": null,
+      "state": "fresh",
+      "provider": "CN_mrs",
+      "behavior": "domain",
+      "sha256": {
+        "cn.yaml": "8200eac66429a3369f0d0afc48ea8b4a362c5ec7957fd5c8b6851b1c5226d25f",
+        "cn.mrs": "0b8c7c4d9773471991dd65737fdb16f3bf1baf2512c8b764d4c235318f01b7c6"
+      }
+    },
+    "geoip/cn": {
+      "count": 5424,
+      "upstream_count": 5424,
+      "own_count": 0,
+      "own_already_upstream": 0,
+      "dropped_covered": 0,
+      "excluded": 0,
+      "skipped": {},
+      "sources": [
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geoip/cn.yaml",
+          "format": "payload",
+          "count": 5424
+        }
+      ],
+      "own": null,
+      "state": "fresh",
+      "provider": "IP_CN_mrs",
+      "behavior": "ipcidr",
+      "sha256": {
+        "cn.yaml": "ae84f7667461924c7dceb5dddad557be18aa8ed630a83f65355a707044e029d6",
+        "cn.mrs": "f4c2b73e2dc0b278aec117fa6a40047d5a3816b6d5e7d63e7ebcfa6a501fcb27"
+      }
+    },
+    "geosite/ai": {
+      "count": 215,
+      "upstream_count": 234,
+      "own_count": 1,
+      "own_already_upstream": 0,
+      "dropped_covered": 0,
+      "excluded": 20,
+      "skipped": {},
+      "sources": [
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/category-ai-!cn.yaml",
+          "format": "payload",
+          "count": 229
+        },
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/anthropic.yaml",
+          "format": "payload",
+          "count": 21
+        },
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/apple-intelligence.yaml",
+          "format": "payload",
+          "count": 5
+        },
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/cursor.yaml",
+          "format": "payload",
+          "count": 5
+        },
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/github-copilot.yaml",
+          "format": "payload",
+          "count": 7
+        },
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/google-gemini.yaml",
+          "format": "payload",
+          "count": 50
+        },
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/huggingface.yaml",
+          "format": "payload",
+          "count": 3
+        },
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/jetbrains-ai.yaml",
+          "format": "payload",
+          "count": 3
+        },
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/openai.yaml",
+          "format": "payload",
+          "count": 28
+        },
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/perplexity.yaml",
+          "format": "payload",
+          "count": 5
+        },
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/poe.yaml",
+          "format": "payload",
+          "count": 2
+        },
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/windsurf.yaml",
+          "format": "payload",
+          "count": 4
+        },
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/xai.yaml",
+          "format": "payload",
+          "count": 5
+        }
+      ],
+      "own": "geosite/ai.yaml",
+      "state": "fresh",
+      "provider": "AI_mrs",
+      "behavior": "domain",
+      "sha256": {
+        "ai.yaml": "52a6ce7ac256fc68aae4ca054b4aeab7757d18d5d96d52c39eede6b98c1070b0",
+        "ai.mrs": "11c62324785b2b1a431b2e010a9af8c2807459338194f130de116177d25d4fe5"
+      }
+    },
+    "geosite/google": {
+      "count": 846,
+      "upstream_count": 1079,
+      "own_count": 0,
+      "own_already_upstream": 0,
+      "dropped_covered": 231,
+      "excluded": 2,
+      "skipped": {},
+      "sources": [
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/google.yaml",
+          "format": "payload",
+          "count": 1079
+        }
+      ],
+      "own": null,
+      "state": "fresh",
+      "provider": "Google_mrs",
+      "behavior": "domain",
+      "sha256": {
+        "google.yaml": "df81429c2a6f4eface43a81af29107b176f6a714ff1de8a9a9fe9a63b0eb8cdb",
+        "google.mrs": "0d102a945a6884b9d2e700525dc7de51b1f4aa7f60c7c8591acdd19c5e243a56"
+      }
+    },
+    "geoip/google": {
+      "count": 6681,
+      "upstream_count": 6681,
+      "own_count": 0,
+      "own_already_upstream": 0,
+      "dropped_covered": 0,
+      "excluded": 0,
+      "skipped": {},
+      "sources": [
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geoip/google.yaml",
+          "format": "payload",
+          "count": 6681
+        }
+      ],
+      "own": null,
+      "state": "fresh",
+      "provider": "IP_Google_mrs",
+      "behavior": "ipcidr",
+      "sha256": {
+        "google.yaml": "33fac54765dc7c2779a78cc952b4c101983571ed97ce3864089593269e509dd5",
+        "google.mrs": "8b9d473cc5e96cc3b42caf011189ba29e905c1cb583ca6cf0bf2336f97f214a7"
+      }
+    },
+    "geosite/samsung": {
+      "count": 42,
+      "upstream_count": 27,
+      "own_count": 15,
+      "own_already_upstream": 0,
+      "dropped_covered": 0,
+      "excluded": 0,
+      "skipped": {},
+      "sources": [
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/samsung.yaml",
+          "format": "payload",
+          "count": 27
+        }
+      ],
+      "own": "geosite/samsung.yaml",
+      "state": "fresh",
+      "provider": "Samsung_mrs",
+      "behavior": "domain",
+      "sha256": {
+        "samsung.yaml": "80b69e06d9a9dd61fbcaa31292f585ab694207a9da7a4062c780fa7458c14d4f",
+        "samsung.mrs": "8dfb8171160c864858985881805505c435f0f7843d0365c925994eab612eb015"
+      }
+    },
+    "geosite/galaxy-store": {
+      "count": 5,
+      "upstream_count": 0,
+      "own_count": 5,
+      "own_already_upstream": 0,
+      "dropped_covered": 0,
+      "excluded": 0,
+      "skipped": {},
+      "sources": [],
+      "own": "geosite/galaxy-store.yaml",
+      "state": "fresh",
+      "provider": "Galaxy_Store_mrs",
+      "behavior": "domain",
+      "sha256": {
+        "galaxy-store.yaml": "126964beb58a01207cd064fb3e911170e811c402058fd2616ca0802f31a3cef1",
+        "galaxy-store.mrs": "628ef6821029e64a24ec43b25ababc93ef75fbd072f99eac5a503a14883a6755"
+      }
+    },
+    "geosite/oracle": {
+      "count": 3,
+      "upstream_count": 0,
+      "own_count": 3,
+      "own_already_upstream": 0,
+      "dropped_covered": 0,
+      "excluded": 0,
+      "skipped": {},
+      "sources": [],
+      "own": "geosite/oracle.yaml",
+      "state": "fresh",
+      "provider": "Oracle_mrs",
+      "behavior": "domain",
+      "sha256": {
+        "oracle.yaml": "c251352ae3ade8e799c037f6b544a0264b23e66d089dddebe16a09b58f447ccc",
+        "oracle.mrs": "c372c1f423ea369add1d62d44a8489b8c4d51e0c8920be2066271062481bedfc"
+      }
+    },
+    "geosite/stun": {
+      "count": 361,
+      "upstream_count": 359,
+      "own_count": 6,
+      "own_already_upstream": 4,
+      "dropped_covered": 0,
+      "excluded": 0,
+      "skipped": {},
+      "sources": [
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/category-stun.yaml",
+          "format": "payload",
+          "count": 359
+        }
+      ],
+      "own": "geosite/stun.yaml",
+      "state": "fresh",
+      "provider": "STUN_mrs",
+      "behavior": "domain",
+      "sha256": {
+        "stun.yaml": "8856be4d61d402f1f1c795e2a9b5fb6f22b9e68e9080ed83b66b798fd69268db",
+        "stun.mrs": "89f92eed87ad8a51a20d5e21b0b8196687b049feb7cafb3f3a0d2e2d3a9e5a02"
+      }
+    },
+    "geosite/nintendo": {
+      "count": 121,
+      "upstream_count": 124,
+      "own_count": 0,
+      "own_already_upstream": 0,
+      "dropped_covered": 0,
+      "excluded": 3,
+      "skipped": {},
+      "sources": [
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/nintendo.yaml",
+          "format": "payload",
+          "count": 124
+        }
+      ],
+      "own": null,
+      "state": "fresh",
+      "provider": "Nintendo_mrs",
+      "behavior": "domain",
+      "sha256": {
+        "nintendo.yaml": "998a9e093499faa09b6e142c3969fdb7444d8e9db8bba037e8584b9402697a60",
+        "nintendo.mrs": "6a3be4f651672699cb3e166e57e6e75134212781118544cd9dc676a115badecd"
+      }
+    },
+    "geosite/private": {
+      "count": 132,
+      "upstream_count": 132,
+      "own_count": 0,
+      "own_already_upstream": 0,
+      "dropped_covered": 0,
+      "excluded": 0,
+      "skipped": {},
+      "sources": [
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/private.yaml",
+          "format": "payload",
+          "count": 132
+        }
+      ],
+      "own": null,
+      "state": "fresh",
+      "provider": "Private_mrs",
+      "behavior": "domain",
+      "sha256": {
+        "private.yaml": "a67866cfd53ace5e96557ad496007e9b33a9b7adf8e6c527112ca3eb9c4c9612",
+        "private.mrs": "df452ab1bfb572f366f00001fa4525f16f137dc670aed2c60af0100dc397d3ec"
+      }
+    },
+    "geoip/private": {
+      "count": 28,
+      "upstream_count": 28,
+      "own_count": 0,
+      "own_already_upstream": 0,
+      "dropped_covered": 0,
+      "excluded": 0,
+      "skipped": {},
+      "sources": [
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geoip/private.yaml",
+          "format": "payload",
+          "count": 28
+        }
+      ],
+      "own": null,
+      "state": "fresh",
+      "provider": "IP_Private_mrs",
+      "behavior": "ipcidr",
+      "sha256": {
+        "private.yaml": "4f4f133ffe03114af009b1b1cb6c03951505005ce67ac4e5226638d9babf4d2b",
+        "private.mrs": "65027bee3076ec49024935c0eb9e4b85a447687db384d4b8d2763b6c2566ec1f"
+      }
+    },
+    "geosite/ntp": {
+      "count": 112,
+      "upstream_count": 113,
+      "own_count": 0,
+      "own_already_upstream": 0,
+      "dropped_covered": 1,
+      "excluded": 0,
+      "skipped": {},
+      "sources": [
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/category-ntp.yaml",
+          "format": "payload",
+          "count": 113
+        }
+      ],
+      "own": null,
+      "state": "fresh",
+      "provider": "NTP_mrs",
+      "behavior": "domain",
+      "sha256": {
+        "ntp.yaml": "42862b4c5c357cfc15889f88451b204e54337a9a4079d9f45e7b831c98605105",
+        "ntp.mrs": "a9095349acc2bfa05c06cfe8e35b2337522bb38f652584ea92917ae3ebf273ff"
+      }
+    },
+    "geosite/ads": {
+      "count": 911,
+      "upstream_count": 917,
+      "own_count": 0,
+      "own_already_upstream": 0,
+      "dropped_covered": 6,
+      "excluded": 0,
+      "skipped": {},
+      "sources": [
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/category-ads-all.yaml",
+          "format": "payload",
+          "count": 917
+        }
+      ],
+      "own": null,
+      "state": "fresh",
+      "provider": "Ads_mrs",
+      "behavior": "domain",
+      "sha256": {
+        "ads.yaml": "df164d7d145776cfccd38e80707355d71ca49e78fffc76f4204ee841191c9859",
+        "ads.mrs": "0e5b4e68c224e9f0f248c85f9cc3f7e9da1a29fde0f7dde474f594739fad2ae3"
+      }
+    },
+    "geosite/amazon": {
+      "count": 157,
+      "upstream_count": 247,
+      "own_count": 0,
+      "own_already_upstream": 0,
+      "dropped_covered": 12,
+      "excluded": 78,
+      "skipped": {},
+      "sources": [
+        {
+          "source": "MetaCubeX/meta-rules-dat@8600f4938937:geo/geosite/amazon.yaml",
+          "format": "payload",
+          "count": 247
+        }
+      ],
+      "own": null,
+      "state": "fresh",
+      "provider": "Amazon_mrs",
+      "behavior": "domain",
+      "sha256": {
+        "amazon.yaml": "d78a3d9f57ffb28115e832459551e2309faf4ca2de2664d6cebaa7bdc8642307",
+        "amazon.mrs": "93f8590e2cb5f9f8d5fbe457424e479ed3353d1e0e0d2c195c959cc248a5e757"
+      }
+    }
+  }
+}
